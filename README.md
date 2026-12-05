@@ -226,8 +226,8 @@ effortIndex = 0.9 × (mA + mF) + 0.1 × (ΔTemp / 2.0°C ceiling)
 ### 1 · Clone the repository
 
 ```bash
-git clone https://github.com/your-username/formfit.git
-cd formfit
+git clone https://github.com/Pratham-U-dev/FormFit.git
+cd FormFit
 ```
 
 ### 2 · Configure API keys
@@ -248,7 +248,7 @@ Alternatively, enter your Gemini key directly in the app under **Profile → Set
 ### 3 · Firebase Setup
 
 1. Create a Firebase project at [console.firebase.google.com](https://console.firebase.google.com)
-2. Add an Android app with package name `com.example`
+2. Add an Android app with package name `com.aistudio.formfit.wqzpxk` (matching `applicationId` in `app/build.gradle.kts`)
 3. Download `google-services.json` and place it at `app/google-services.json`
 4. Enable **Cloud Firestore** in the Firebase console
 
